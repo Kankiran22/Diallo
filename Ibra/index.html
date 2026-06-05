@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+
+<header>
+  <h1>PC Store</h1>
+  <nav>
+    <a href="#Accueil">Accueil</a>
+    <a href="#Produits">Produits</a>
+    <a href="#Contact">Contact</a>
+    <a href="#Panier">Panier</a>
+  </nav>
+</header>
+<main>
+  <section class="hero"> 
+  <h2>Bienvenue sur notre boutique PC Store</h2>
+  <p>Les meilleurs composants au meilleur prix</p>
+  </section>
+
+  
+    <section id="Produits">
+        <h2>Produits</h2>
+        <div class="produits">
+            <div class="produit" data-nom="Carte Mere" data-prix="89">
+                <img src="./image/Carte Mere.jpg" alt="Carte Mère">
+                <h3>Carte Mère</h3>
+                <p>ROG Strix B550-A Gaming Carte mère AMD Ryzen AM4 ATX</p>
+                <p class="prix">89 €</p>
+                <button class="btn btn-ajouter">Ajouter au panier</button>
+            </div>
+            
+            <div class="produit" data-nom="Carte graphique" data-prix="39">
+                <img src="./image/Carte graphique.jpg" alt="Carte graphique">
+                <h3>Carte graphique</h3>
+                <p>Nvidia Quadro K600 1 Go GDDR3 </p>
+                <p class="prix">39 €</p>
+                <button class="btn btn-ajouter">Ajouter au panier</button>
+            </div>
+            
+            <div class="produit" data-nom="RAM 16 Go DDR4" data-prix="59">
+                <img src="./image/RAM.jpg" alt="RAM 16 Go">
+                <h3>RAM 16 Go DDR4</h3>
+                <p>Fréquence 3200 MHz, idéale pour le multitâche.</p>
+                <p class="prix">59 €</p>
+                <button class="btn btn-ajouter">Ajouter au panier</button>
+            </div>
+            
+            <div class="produit" data-nom="Clé USB" data-prix="18,99">
+                <img src="/image/Clé USB.jpg" alt="Clé USB">
+                <h3>Clé USB</h3>
+                <p>Vansuny Clé USB C 128 Go 3.0 Clef USB C Dual</p>
+                <p class="prix">18,99 €</p>
+                <button class="btn btn-ajouter">Ajouter au panier</button>
+            </div>
+        </div>
+    </section>
+    
+    <section id="Panier">
+        <h2>Panier</h2>
+        <p id="panier-vide">Votre panier est vide.</p>
+        <table id="table-panier" style="display:none;">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix unitaire</th>
+                    <th>Quantité</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total général</td>
+                    <td id="total-general">0 €</td>
+                    <td></td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <section id="Contact">
+        <h2>Contact</h2>
+        <p>Une question sur une commande ou un produit ? Écrivez-nous :</p>
+        <form onsubmit="event.preventDefault(); alert('Message envoyé (simulation).');">
+            <input type="text" name="nom" placeholder="Votre nom" required>
+            <input type="email" name="email" placeholder="Votre email" required>
+            <textarea name="message" rows="4" placeholder="Votre message"></textarea>
+            <button class="btn" type="submit">Envoyer</button>
+        </form>
+    </section>
+</main> 
+<footer>
+  <p>© 2026 PC Store - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
